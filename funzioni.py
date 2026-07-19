@@ -63,7 +63,7 @@ def f_query(coord, t1_UTC, t2_UTC):
 
 def f_plot(df_query, coord, t2_locale, UTCoffset, freq, cartella_output, nome_output, path_shapefile):
     
-    font_files = font_manager.findSystemFonts(fontpaths=f'{path_shapefile}/NotesEsa_font')
+    font_files = font_manager.findSystemFonts(fontpaths=f'{path_shapefile}/font/NotesEsa')
     for font_file in font_files:
         font_manager.fontManager.addfont(font_file)
         
