@@ -51,6 +51,9 @@ t2_UTC = t2_locale.tz_convert('UTC').tz_localize(None)
 t1_locale = t1_locale.tz_localize(None)
 t2_locale = t2_locale.tz_localize(None)
 
+# t1_locale = pd.Timestamp('2026-09-09 03:00:00')
+# t2_locale = pd.Timestamp('2026-09-09 10:00:00')
+
 cartella_output = f'{cartella_main_output}/{t2_UTC.year}/{t2_UTC.month:02d}/{t2_UTC.day:02d}'
 os.makedirs(cartella_output, exist_ok=True)
 nome_output = f'sflocs{t2_UTC.hour:02d}{t2_UTC.minute:02d}'
